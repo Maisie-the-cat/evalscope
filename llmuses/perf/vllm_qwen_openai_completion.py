@@ -14,9 +14,14 @@ def get_query(model: str, prompt: str, **kwargs) -> Dict:
     """    
     return {
         "model": model,
-        "prompt": "<|im_start|>system\nYour are a helpful assistant.<|im_end|>\n<|im_start|>user\n%s<|im_end|>\n<|im_start|>assistant\n"%prompt,
-        "stop": ["<|im_end|>", "<|endoftext|>"],
-        "stream": True,
+         "stop": ["<|im_end|>", "<|endoftext|>"],
+         "stream": True,
+        "messages": [
+           {
+           "content": "\"%s\","%prompt,
+           "role": "user"
+          }
+        ],
         **kwargs
         }
     
