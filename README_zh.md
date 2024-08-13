@@ -377,7 +377,7 @@ python evalscope/run_arena.py --c registry/config/cfg_arena.yaml
 
 ```shell
 # Usage:
-streamlit run viz.py -- --review-file evalscope/registry/data/qa_browser/battle.jsonl --category-file evalscope/registry/data/qa_browser/category_mapping.yaml
+streamlit run viz.py --review-file evalscope/registry/data/qa_browser/battle.jsonl --category-file evalscope/registry/data/qa_browser/category_mapping.yaml
 ```
 
 
